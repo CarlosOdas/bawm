@@ -37,3 +37,15 @@
 **Linhas de coautoria:** na v0, todas. Ao fechar a letra final, marcar linha a linha o que ficou da v0 sem alteração, o que foi reescrito pelo Carlos e o que é novo. **Só as linhas do Carlos sustentam registro na associação e titularidade na LANDR.**
 
 **Fontes e referências:** nenhuma citação. Homenagens apenas de gênero e arranjo (ver `../README.md` §4).
+
+## 2. Componente de IA
+
+| | |
+|---|---|
+| Modelo | Suno v5.5 |
+| Custom Model ou Style Persona usada | *(decidir: voz de Saudades Do Futuro ou voz nova)* |
+| **Assinatura ativa no momento da geração** | ☐ sim — data: |
+
+**Pacote de arranjo:** `suno-v1.md` (06/12/2026), sobre a letra v0. Styles, Exclude, mapa e sliders exatos estão lá. Copie para cá o que for **efetivamente colado** no dia da geração, com as alterações, se houver.
+
+**Gerações:** *(ID · data · descartada ou escolhida · por quê)*
